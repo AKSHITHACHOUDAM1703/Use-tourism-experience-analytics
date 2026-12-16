@@ -1,0 +1,141 @@
+{
+  "data": {
+    "rows": 52930,
+    "columns": 24,
+    "users": 33530,
+    "attractions": 30,
+    "years": "2013-2022",
+    "missing_user_city": 8,
+    "missing_user_region": 32
+  },
+  "regression": {
+    "best": "LightGBM",
+    "table": [
+      {
+        "Model": "Baseline (mean rating)",
+        "R2": -0.0,
+        "RMSE": 0.9705,
+        "MSE": 0.9418,
+        "MAE": 0.7594
+      },
+      {
+        "Model": "Linear (Ridge)",
+        "R2": 0.0968,
+        "RMSE": 0.9223,
+        "MSE": 0.8507,
+        "MAE": 0.7227
+      },
+      {
+        "Model": "Random Forest",
+        "R2": 0.1105,
+        "RMSE": 0.9153,
+        "MSE": 0.8378,
+        "MAE": 0.7163
+      },
+      {
+        "Model": "XGBoost",
+        "R2": 0.1298,
+        "RMSE": 0.9053,
+        "MSE": 0.8196,
+        "MAE": 0.7093
+      },
+      {
+        "Model": "LightGBM",
+        "R2": 0.1328,
+        "RMSE": 0.9037,
+        "MSE": 0.8168,
+        "MAE": 0.7092
+      }
+    ],
+    "importance": {
+      "AttractionCityId": 0.0,
+      "ContinentId": 723.0234,
+      "RegionId": 1846.6691,
+      "VisitModeId": 3093.2229,
+      "VisitYear": 6882.7216,
+      "CountryId": 9122.0995,
+      "VisitMonth": 10257.7297,
+      "AttractionTypeId": 18945.0484,
+      "AttractionId": 24525.4513
+    }
+  },
+  "classification": {
+    "best": "XGBoost",
+    "table": [
+      {
+        "Model": "Random Forest",
+        "Accuracy": 0.388,
+        "Precision": 0.4454,
+        "Recall": 0.388,
+        "F1": 0.4089,
+        "Macro_F1": 0.3064
+      },
+      {
+        "Model": "XGBoost",
+        "Accuracy": 0.3862,
+        "Precision": 0.4515,
+        "Recall": 0.3862,
+        "F1": 0.4097,
+        "Macro_F1": 0.3094
+      },
+      {
+        "Model": "LightGBM",
+        "Accuracy": 0.3833,
+        "Precision": 0.4465,
+        "Recall": 0.3833,
+        "F1": 0.4061,
+        "Macro_F1": 0.3039
+      }
+    ],
+    "labels": [
+      "Business",
+      "Couples",
+      "Family",
+      "Friends",
+      "Solo"
+    ],
+    "importance": {
+      "Rating": 0.0754999965429306,
+      "VisitYear": 0.07890000194311142,
+      "ContinentId": 0.08820000290870667,
+      "VisitMonth": 0.08829999715089798,
+      "RegionId": 0.094200000166893,
+      "CountryId": 0.10589999705553055,
+      "AttractionId": 0.121799997985363,
+      "AttractionTypeId": 0.14169999957084656,
+      "AttractionCityId": 0.20550000667572021
+    }
+  },
+  "recommendation": {
+    "table": [
+      {
+        "Method": "popularity",
+        "HitRate@3": 0.1241,
+        "HitRate@5": 0.1325,
+        "MRR": 0.201
+      },
+      {
+        "Method": "content",
+        "HitRate@3": 0.3501,
+        "HitRate@5": 0.5246,
+        "MRR": 0.2786
+      },
+      {
+        "Method": "cf",
+        "HitRate@3": 0.5875,
+        "HitRate@5": 0.727,
+        "MRR": 0.5238
+      },
+      {
+        "Method": "hybrid",
+        "HitRate@3": 0.5666,
+        "HitRate@5": 0.7188,
+        "MRR": 0.4863
+      }
+    ],
+    "users": 7556,
+    "rmse_cf": 1.1921364666734995,
+    "rmse_item_mean": 0.8324110302963289,
+    "density": 0.045
+  }
+}
